@@ -1,15 +1,37 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        //task 1
+        int[] arr = new int[]{1,2,3};
+        double [] arr2 = {1.57, 7.654, 9.986};
+        char [] strArr = new char[3];
+        strArr[0] ='A';
+        strArr[1]='B';
+        strArr[2]='C';
+        //task 2
+        System.out.print(arr[0]+", "+arr[1]+", "+ arr[2]);
+        System.out.println();
+        System.out.print(arr2[0]+", "+arr2[1]+", "+ arr2[2]);
+        System.out.println();
+        System.out.print(strArr[0]+", "+strArr[1]+", "+ strArr[2]);
+        System.out.println();
+        //task 3
+        System.out.print(arr[2]+", "+arr[1]+", "+ arr[0]);
+        System.out.println();
+        System.out.print(arr2[2]+", "+arr2[1]+", "+ arr2[0]);
+        System.out.println();
+        System.out.print(strArr[2]+", "+strArr[1]+", "+ strArr[0]);
+        System.out.println();
+        //4 task
+        for(int i=0; i<arr.length; i++){
+            if (arr[i]%2==1){
+                arr[i] +=1;
+            }
+        }
+        System.out.println(Arrays.toString(arr));
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+
+
+
         }
     }
-}
